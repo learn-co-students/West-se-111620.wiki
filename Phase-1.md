@@ -15,9 +15,6 @@ arr.each do |num|
   puts add_two
 end
 
-# 3
-# 4
-# 5
 
 `
 
